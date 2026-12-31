@@ -30,15 +30,18 @@ src/
 ## Getting Started
 
 1. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 2. **Configure environment variables** (optional for local dev, recommended for production)
    Copy `.env.example` to `.env`:
+
    ```bash
    cp .env.example .env
    ```
+
    Fill in your EmailJS credentials and profile links:
    - `VITE_EMAILJS_SERVICE_ID`
    - `VITE_EMAILJS_TEMPLATE_ID`
@@ -48,6 +51,7 @@ src/
    - `VITE_CV_URL` (optional; defaults to `/Sk_Rajesh_CV.pdf`)
 
 3. **Run development server**
+
    ```bash
    npm run dev
    ```

@@ -1,0 +1,58 @@
+import type { EducationItem } from '../types/portfolio';
+
+export const educationData: EducationItem[] = [
+  {
+    id: 'cit-btech',
+    institution: 'Camellia Institute of Technology',
+    boardOrUniversity:
+      'Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal',
+    degree: 'Bachelor of Technology (B.Tech)',
+    field: 'Computer Science & Engineering',
+    duration: '2019 – 2022',
+    grade: 'CGPA: 8.62',
+    skills: [
+      'Computer Science & Engineering',
+      'Data Structures & Algorithms',
+      'OOP',
+      'Java',
+      'C',
+      'C++',
+      'Python',
+      'DBMS',
+      'SQL',
+      'Operating Systems',
+      'Computer Networks',
+      'Software Engineering',
+      'Software Development',
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'Problem Solving',
+      'Analytical Skills',
+    ],
+  },
+  {
+    id: 'scm-diploma',
+    institution: 'SCM Institute of Engineering & Technology',
+    boardOrUniversity:
+      'West Bengal State Council of Technical & Vocational Education & Skill Development',
+    degree: 'Diploma',
+    field: 'Computer Science & Technology',
+    duration: 'Completed June 2019',
+    grade: '1st Class with Distinction',
+    skills: [
+      'Computer Science',
+      'C Programming',
+      'C++',
+      'Java',
+      'DBMS',
+      'Data Structures',
+      'Computer Networks',
+      'Operating Systems',
+      'OOP',
+      'HTML',
+      'CSS',
+      'SQL',
+    ],
+  },
+];

@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 2016 >> stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Sk Rajesh \(RJ\)) Tj
+T* (Flutter Developer | Software Engineer | Full-Stack Developer) Tj
+T* (LinkedIn: https://www.linkedin.com/in/sk-rajesh-1a498b165/) Tj
+T* () Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Software Developer with 2+ years of professional experience specializing in Flutter and Dart,) Tj
+T* (focused on building scalable, maintainable, and high-performance applications.) Tj
+T* (Currently contributing to enterprise-level aviation and airport operations management applications) Tj
+T* (at Aiinhome Technologies Pvt. Ltd., while expanding into Node.js, backend development,) Tj
+T* (database management, and REST API design.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (- Mobile: Flutter, Dart, BLoC, Freezed, Clean Architecture, Feature-First Architecture, SOLID) Tj
+T* (- Networking & DI: REST APIs, Dio, GetIt, Dartz) Tj
+T* (- Databases & Web: MySQL, SQL, HTML5, CSS3, JavaScript \(Learning: React, TypeScript, Node.js, Express.js\)) Tj
+T* (- Tools: Git, GitHub, Postman \(Learning: Docker, Firebase\)) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* (- Software Developer \(Full-time\) | Aiinhome Technologies Pvt. Ltd. | Aug 2024 - Present) Tj
+T* (  Flight operations, baggage management, passenger experience, airport inspections, leadership dashboards.) Tj
+T* (- Junior Software Developer \(Apprenticeship\) | AiVista Technologies Pvt. Ltd. | Apr 2024 - Jul 2024) Tj
+T* (- Freelance Web Developer | Self-employed | Oct 2022 - Mar 2024 \(PhotograFeed: photografeed.in\)) Tj
+T* (- Junior Software Engineer | OS4ED - Open Solutions for Education, Inc. | Sep 2022) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (- B.Tech in Computer Science & Engineering | Camellia Institute of Technology \(MAKAUT\) | 2019 - 2022 | CGPA: 8.62) Tj
+T* (- Diploma in Computer Science & Technology | SCM Institute of Engineering & Technology | Jun 2019 | 1st Class with Distinction) Tj
+T* () Tj
+T* (RECOGNITION) Tj
+T* (- Certificate of Outstanding Attendance Recognition | Aiinhome Technologies Pvt. Ltd. | 11 Apr 2026) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002309 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2379
+%%EOF

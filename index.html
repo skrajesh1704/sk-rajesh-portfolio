@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sk Rajesh (RJ) | Flutter Developer &amp; Software Engineer</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Sk Rajesh, a Flutter Developer and Software Engineer specializing in Dart, BLoC, Clean Architecture and modern application development."
+    />
+    <meta
+      name="keywords"
+      content="Sk Rajesh, RJ, Flutter Developer, Software Engineer, Full-Stack Developer, Dart, BLoC, Clean Architecture, React, TypeScript"
+    />
+    <meta name="author" content="Sk Rajesh (RJ)" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sk Rajesh (RJ) | Flutter Developer &amp; Software Engineer" />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Sk Rajesh, a Flutter Developer and Software Engineer specializing in Dart, BLoC, Clean Architecture and modern application development."
+    />
+    <meta property="og:site_name" content="Sk Rajesh (RJ) Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sk Rajesh (RJ) | Flutter Developer &amp; Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Explore the portfolio of Sk Rajesh, a Flutter Developer and Software Engineer specializing in Dart, BLoC, Clean Architecture and modern application development."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('rj-portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-violet-500/30 selection:text-violet-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
